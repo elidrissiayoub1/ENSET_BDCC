@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<soapenv:Envelope xmlns:soapenv="http://schemas.xmlsoap.org/soap/envelope/" xmlns:ban="http://ws.banque.tp4/">
+  <soapenv:Header/>
+  <soapenv:Body>
+    <ban:conversion>
+      <mt>100</mt>
+    </ban:conversion>
+  </soapenv:Body>
+</soapenv:Envelope>
