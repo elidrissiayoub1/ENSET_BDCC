@@ -1,0 +1,33 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<xs:schema xmlns:xs="http://www.w3.org/2001/XMLSchema">
+  <xs:simpleType name="TypeEtat">
+    <xs:restriction base="xs:token">
+      <xs:enumeration value="reçu"/>
+      <xs:enumeration value="non reçu"/>
+    </xs:restriction>
+  </xs:simpleType>
+  <xs:complexType name="TypePersonne">
+    <xs:attribute name="cin" type="xs:string" use="required"/>
+    <xs:attribute name="nom" type="xs:string" use="required"/>
+    <xs:attribute name="prenom" type="xs:string" use="required"/>
+    <xs:attribute name="ville" type="xs:string" use="required"/>
+  </xs:complexType>
+  <xs:element name="rapport">
+    <xs:complexType>
+      <xs:sequence>
+        <xs:element name="mandat" minOccurs="1" maxOccurs="unbounded">
+          <xs:complexType>
+            <xs:sequence>
+              <xs:element name="expediteur" type="TypePersonne"/>
+              <xs:element name="destinataire" type="TypePersonne"/>
+            </xs:sequence>
+            <xs:attribute name="num" type="xs:string" use="required"/>
+            <xs:attribute name="date" type="xs:date" use="required"/>
+            <xs:attribute name="montant" type="xs:decimal" use="required"/>
+            <xs:attribute name="etat" type="TypeEtat" use="required"/>
+          </xs:complexType>
+        </xs:element>
+      </xs:sequence>
+    </xs:complexType>
+  </xs:element>
+</xs:schema>
