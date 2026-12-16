@@ -1,0 +1,8 @@
+releve (@RIB)
+├── dateReleve : 2021-11-10
+├── solde : 14500
+└── operations (@dateDebut, @dateFin)
+    ├── operation (@type=CREDIT, @date, @montant=9000, @description)
+    ├── operation (@type=DEBIT, @date, @montant=3400, @description)
+    ├── operation (@type=DEBIT, @date, @montant=120, @description)
+    └── operation (@type=CREDIT, @date, @montant=70000, @description)
